@@ -1,0 +1,89 @@
+┌─────────────────────────────────────────────────────────┐
+│                                                         │
+│                  EMBER & PLATE                          │
+│                                                         │
+│        HOME     MENU     OUR STORY     CONTACT          │
+│                         🔥                              │
+│                                                         │
+│                                                         │
+│                  AN EVENING                             │
+│                WORTH REMEMBERING                        │
+│                                                         │
+│        Food. Fire. Music. Conversation.                 │
+│                                                         │
+│             [ EXPLORE THE MENU ]                        │
+│                                                         │
+│                                                         │
+└─────────────────────────────────────────────────────────┘
+
+
+
+
+
+src/
+│
+├── styles/
+│   ├── global.css
+│   ├── navbar.css
+│   ├── home.css
+│   ├── menu.css
+│   ├── story.css
+│   ├── contact.css
+│   └── product.css
+│
+├── pages/
+│   ├── home.js
+│   ├── menu.js
+│   ├── story.js
+│   ├── contact.js
+│   └── product.js
+│
+├── components/
+│   ├── navbar.js
+│   ├── menuCard.js
+│   └── footer.js
+│
+├── data/
+│   └── menuData.js
+│
+├── images/
+│
+├── index.js
+└── template.html
+
+
+
+restaurant-page/
+│
+├── src/
+│   │
+│   ├── index.js
+│   ├── template.html
+│   ├── styles.css
+│   │
+│   ├── data/
+│   │   └── menuData.js
+│   │
+│   ├── pages/
+│   │   ├── home.js
+│   │   ├── menu.js
+│   │   ├── contact.js
+│   │   └── item.js
+│   │
+│   ├── components/
+│   │   ├── navbar.js
+│   │   ├── menuCard.js
+│   │   ├── categoryNav.js
+│   │   ├── button.js
+│   │   └── footer.js
+│   │
+│   └── images/
+│       ├── hero.jpg
+│       ├── breakfast/
+│       ├── lunch/
+│       └── dinner/
+│
+├── package.json
+├── webpack.config.js
+├── .gitignore
+└── README.md
