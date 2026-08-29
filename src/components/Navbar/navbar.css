@@ -1,0 +1,90 @@
+header {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  background: rgba(23, 19, 16, 0.96);
+}
+
+nav {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: min(120rem, 92%);
+  height: 10rem;
+  margin: 0 auto;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.brand-name {
+  color: var(--cream);
+  font-family: var(--heading-font);
+  font-size: 2.4rem;
+  letter-spacing: 0.15rem;
+}
+
+.brand-tagline {
+  color: var(--taupe);
+  font-size: 1rem;
+  letter-spacing: 0.18rem;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 3.5rem;
+}
+
+.nav-button {
+  position: relative;
+
+  padding: 1rem 0;
+
+  color: var(--taupe);
+  font-size: 1.3rem;
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+
+  transition:
+    color 250ms ease,
+    transform 250ms ease;
+}
+
+.nav-button:hover,
+.nav-button.active {
+  color: var(--cream);
+}
+
+.nav-button:hover {
+  transform: translateY(-2px);
+}
+
+/* Our future fire position */
+.nav-ember {
+  position: absolute;
+
+  bottom: 0.8rem;
+  left: 0;
+
+  width: 2.4rem;
+  height: 0.7rem;
+
+  opacity: 0;
+
+  background: var(--ember);
+  border-radius: 50%;
+
+  filter: blur(3px);
+
+  transition:
+    left 350ms ease,
+    opacity 250ms ease;
+}

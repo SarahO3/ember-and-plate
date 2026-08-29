@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+  --obsidian: #171310;
+  --espresso: #241a15;
+  --burgundy: #4a211f;
+  --ember: #a94a24;
+  --amber: #c68a45;
+  --cream: #f4ebdd;
+  --taupe: #b9a99a;
+
+  --heading-font: "Playfair Display", serif;
+  --body-font: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background: var(--obsidian);
+  color: var(--cream);
+  font-family: var(--body-font);
+  font-size: 1.6rem;
+}
+
+button {
+  border: none;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+
+#content {
+  min-height: calc(100vh - 10rem);
+}

@@ -1,6 +1,11 @@
-// import  "./css/style.css"
+import createAppLayout from "./app/appLayout.js"
 
 
-// import home from "./home.js"
+createAppLayout()
 
-console.log("Welcome to Ember & Plate 🔥");
+
+
+
+
+
+
