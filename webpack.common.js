@@ -1,10 +1,10 @@
-// webpack.config.js
+//both production and development need things from this file
+
+
 import path from "node:path";
 import HtmlWebpackPlugin from "html-webpack-plugin";
 
 export default {
-  mode: "development",
-
   entry: "./src/index.js",
 
   output: {
@@ -19,22 +19,18 @@ export default {
     }),
   ],
 
-  devServer: {
-    static: "./dist",
-    port: 8080,
-    open: true,
-  }, 
-
   module: {
     rules: [
       {
         test: /\.css$/i,
         use: ["style-loader", "css-loader"],
       },
+
       {
         test: /\.html$/i,
         use: ["html-loader"],
       },
+
       {
         test: /\.(png|svg|jpg|jpeg|gif)$/i,
         type: "asset/resource",
